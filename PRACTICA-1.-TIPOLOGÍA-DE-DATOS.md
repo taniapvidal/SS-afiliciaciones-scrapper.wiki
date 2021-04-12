@@ -6,6 +6,6 @@ La actividad ha sido realizada por Jordi Sánchez Ferrer y Tania Piñeiro Vidal,
 
 # Ficheros del código fuente
 
-* web_scrapper.py: contiene la versión inicial del código en Python mediante el cuál, aplicando técnicas de web scrapping se obtiene el dataset en formato csv.
+* code/web_scrapper.py: contiene el código en Python mediante el cuál, aplicando técnicas de web scrapping se obtiene el dataset en formato csv.
 * Afiliaciones a la seguridad Social.csv: contiene el dataset con la información sobre el número de afiliaciones a la Seguridad Social en España y en Catalunya y la variación interanual según régimen y sector. El dataset recoge información desde 01/1994 a 02/2021.
-* PRAC1_TipologiaDeDatos_v1.pdf: contiene la primera versión de las preguntas planteadas sobre el dataset, como parte de la PRACTICA 1 de la asignatura
+* PRAC1_TipologiaDeDatos.pdf: contiene la descripción del dataset y las respuestas a las preguntas planteadas sobre el mismo, como parte de la PRACTICA 1 de la asignatura.
